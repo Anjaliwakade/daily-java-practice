@@ -1,0 +1,76 @@
+
+Phase 1: Foundation & Core Java (Months 1–2)
+
+Ya phase madhe tumhi programming cha base ani logic pakka karal.
+• Core Java (Java 17/21): Variables, Data Types, Loops, Arrays, Strings.
+• OOPs Concepts: Classes, Objects, Inheritance, Polymorphism, Abstraction, Encapsulation (Interviewer cha saglyat avadta topic).
+• Advanced Core Java: Exception Handling, Collections Framework (List, Set, Map), Multithreading, Java 8+ Features (Lambda Expressions, Streams API).
+• Version Control: Git & GitHub (Code save karne ani team sobat share karne).
+
+Phase 2: Database & Backend Development (Months 3–4)
+
+Ya phase madhe tumhi real-world software ani APIs banavayla shikal.
+• Databases (SQL): PostgreSQL kiva MySQL (Tables banavane, Joins, Queries lihine).
+• Spring Framework & Spring Boot: Dependency Injection, Spring MVC, REST APIs banavane.
+• Database Connectivity: Spring Data JPA & Hibernate (Java code la database shi jodne).
+• Security: Spring Security & JWT (Login/Signup ani data surakshit thevne).
+• Build Tools: Maven kiva Gradle.
+
+Phase 3: Microservices & Enterprise Architecture (Month 5)
+
+Mothya companies (Banks/MNCs) madhe software kase chalte te ya phase madhe shikave.
+• Microservices Basics: Mothya software la chhotya bhaganmadhe todun chalavane (Spring Cloud, API Gateway).
+• Caching & Messaging (Basic): Redis (App fast karnyasathi) ani Apache Kafka (Data transfer sathi).
+• API Testing: Postman ani JUnit / Mockito (Code barobar kam kartoy ki nahi he check karne).
+
+Phase 4: Cloud & DevOps — The Evergreen Shield (Month 6)
+
+Tumcha code laptop madhun baher kadhun live internet var chalavanyachi skill.
+• Linux Basics: Basic Linux commands (Servers var kam karnyasathi).
+• Containerization: Docker (Tumchya Java app la eka box madhe pack karne jene-karun to kuthehi crash na hota chalel).
+• Cloud Platform (AWS):
+	• EC2 (Virtual Servers)
+	• S3 (File Storage)
+	• RDS (Cloud Database)
+	• IAM (Security & Permissions)
+• CI/CD Pipelines: GitHub Actions kiva Jenkins (Code push kelyavar automatic deploy hone).
+• Orchestration (Bonus): Kubernetes (K8s) che basic concepts.
+
+Phase 5: Future-Proofing & Interview Prep (Ongoing)
+
+AI sobat pudhe rahanyasathi ani job milavanyasathi.
+• Spring AI (Bonus): Java app madhe ChatGPT/AI APIs jodne.
+• Basic DSA (Data Structures & Algorithms): Arrays, Strings, LinkedList, Stack, Queue (Fresher interviews sathi).
+• System Design Basics: Load Balancing, Scalability (10 lakh users ekach veli aale tar app kase sambhalayche).
+////////////////////////////////////////////////
+
+
+
+AI Team Madhe Basnyasathi 5 Basic Skills (2–3 Weeks Plan)
+
+1. Basic Python (7–10 Days):
+	• Variables, Loops, Functions, Lists, ani Dictionaries (Python madhla saglyat mahatvacha topic, karan sagla AI data yatach yeto).
+	• JSON Data Handle Karne: API madhun yenara data vachane ani pathavane.
+	• pip vaprun navin libraries install karne.
+2. REST APIs & FastAPI Basics (3–4 Days):
+	• Tumchya project cha main backend Java madhe aahe, tyamule Python AI team aapla code API banvun Java la dete.
+	• FastAPI (kiva Flask) madhe ek chhoti API kashi banvaychi ani Postman var ti kashi test karaychi, evdhe shika.
+
+    /////////////////////////////////////////
+
+    3. LLM APIs & Prompt Engineering (2–3 Days):
+	• ChatGPT (OpenAI), Gemini, kiva AWS Bedrock chya APIs Python code madhun kashya call karaychya.
+	• System Prompt ani User Prompt lihun AI kadun barobar uttar kase kadhun ghyayche.
+
+
+    /////////////////////////////
+
+    1. RAG (Retrieval-Augmented Generation) Concept (3–4 Days):
+	• Aajkal 80% office AI projects RAG var chaltat (mhanjech company chya PDFs/documents madhun AI ne uttar shodhne).
+	• Fakt yaachi basic step-by-step process samjun ghya: Document load karne → Chhote tukde (Chunking) karne → Vector Database madhe thevne → Uttar shodhne. (Frameworks: LangChain kiva LlamaIndex che basics).
+2. Git & GitHub Basics (2 Days):
+	• Team cha code download karne (git clone), swatahcha code takne (git push), ani navin branch banavane—team madhe basnyasathi he khup garajeche aahe.
+
+
+////////////////////////////////////////
+
